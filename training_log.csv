@@ -267,3 +267,4 @@ Datum,Nr,Dauer_sek,Kcal,Watt,MaxHF,Rec,RR_ruhe,RR_training,RR_abend,Kinomap,Stre
 4.12,210,349,60,180,118,,,,,,,2.14,86,363,,,,49.2,"Donauinsel (Ride-App, eigenes Logformat), kurze Abendfahrt 2,1 km in 5:49 min, nach der Fahrt vom Vormittag (Nr 209) dritte Einheit des Tages mit den Probestarts, ohne Pacemaker (nachträglich 180 W als Vorgabe), ohne Kinomap"
 4.12,211,1826,352,202,133,,,,,,,16.65,80,361,,,,49.8,"Donauinsel (Ride-App, eigenes Logformat), 16,7 km in 30:26 min, späte Abendfahrt (23:02), dritte Einheit des Tages nach Nr 209 und 210, ohne Pacemaker (nachträglich 180 W als Vorgabe), ohne Kinomap"
 5.12,–,,,,,,,,133/76/71 (01:40),,,,,,,,,,Median aus 3 Messungen
+5.12,–,,,,,,135/82/77 (11:35),,,,,,,,,,,,Median aus 3 Messungen; bei einer Messung Symbol für unregelmäßigen Herzschlag
