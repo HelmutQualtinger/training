@@ -275,3 +275,5 @@ Datum,Nr,Dauer_sek,Kcal,Watt,MaxHF,Rec,RR_ruhe,RR_training,RR_abend,Kinomap,Stre
 7.12,–,,,,,,,,145/86/67 (00:25),,,,,,,,,,Median aus 4 Messungen; Puls 66.5 aufgerundet auf 67
 7.12,–,,,,,,134/79/74 (09:59),,,,,,,,,,,,Median aus 3 Messungen
 8.12,214,2444,425,182,117,,,124/82/79,,,,21.46,75,338,,,22,48.8,"Donauinsel (3D-Spiel), Dienstag 8.12., 41 min, Plan Grundlage 140–150 W, Vorgabe 150 W, ohne Kinomap"
+9.12,215,503,79,165,107,,,,,,,3.76,74,272,,,,54.1,"EUR (3D-Spiel), Mittwoch 9.12., kurze erste Fahrt 8 min, Vorgabe 170 W, ohne Kinomap"
+9.12,216,1993,341,179,113,,,,,,,14.64,74,328,,,,59.9,"EUR (3D-Spiel), Mittwoch 9.12., zweite Fahrt des Tages, 33 min, Vorgabe 180 W, ohne Kinomap"
