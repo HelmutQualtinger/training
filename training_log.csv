@@ -287,3 +287,4 @@ Datum,Nr,Dauer_sek,Kcal,Watt,MaxHF,Rec,RR_ruhe,RR_training,RR_abend,Kinomap,Stre
 16.12,223,2400,354,154,111,,,122/78/83,,,,18.60,75,257,,,23,33.3,"Fließender Wechsel 3x8 min (175/205 W), Pausen 100 W, Vorgabe wechsel-3x8, ohne Kinomap, mittelmäßig anstrengend"
 16.12,224,2802,416,155,117,,,131/82/81,,,,18.70,68,313,,,24,56.4,"Rom 3D Live-Ergometer (Stufe aus der Steigung), große Runde 18,7 km, Pacemaker 150 W, 2. Einheit am Mittwoch 16.12., locker gefahren Ø 155 W, Gewicht im Spiel 112 kg (wirkt nur auf Fahrzeit und Abstand zum Pacemaker, nicht auf die Watt), ohne Kinomap"
 17.12,–,,,,,,134/78/72 (09:58),,,,,,,,,,,,
+17.12,225,2360,413,183,117,,,119/73/91,,,,21.46,76,253,,,23,47.3,"Donauinsel (3D-Spiel), Donnerstag 17.12., 39 min, Vorgabe im Spiel 180 W (laut Log), laut Wochenplan eigentlich Ruhetag, danach starke Müdigkeit und Schläfrigkeit bei ziemlich niedrigem Puls, ohne Kinomap"
