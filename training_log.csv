@@ -301,3 +301,4 @@ Datum,Nr,Dauer_sek,Kcal,Watt,MaxHF,Rec,RR_ruhe,RR_training,RR_abend,Kinomap,Stre
 26.12,–,,,,,,,,131/75/71 (20:40),,,,,,,,,,Median aus 3 Messungen
 27.12,235,2537,390,161,126,,,111/74/91,,,,19.97,75,222,,,23,35.0,"Las Vegas Strip (3D-Spiel), Sonntag 27.12., 42 min, Vorgabe im Spiel 170 W (laut Log), Plan Grundlage locker 130–140 W, Puls unter 105, ziemlich erschöpfend, Atmung, Herz und Muskeln gefordert, ohne Kinomap"
 31.12,236,1988,328,173,116,,,131/77/86,,,,15.07,73,269,,,23,46.8,"Wien (3D-Spiel), Donnerstag 31.12., 33 min, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 173 W, nach drei Ruhetagen, ohne Kinomap"
+31.12,237,2033,327,168,114,,,142/86/89,,,,15.07,73,276,,,23,47.4,"Wien (3D-Spiel), Rennen, Donnerstag 31.12. abends, 34 min, 2. Einheit des Tages, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 168 W, ohne Kinomap"
