@@ -58,9 +58,11 @@ def repo_root() -> Path:
 
 
 def parse_date_str(s: str) -> datetime.date:
-    """'D.M' (no year, no leading zeros) -> date in 2026."""
+    """'D.M' (no year, no leading zeros) -> date. The log starts on START_DATE,
+    so a day before that in the year belongs to 2027 (good until May 2027)."""
     d, m = s.split('.')
-    return datetime.date(2026, int(m), int(d))
+    date = datetime.date(2026, int(m), int(d))
+    return date if date >= START_DATE else date.replace(year=2027)
 
 
 def fmt_date(d: datetime.date) -> str:
@@ -83,7 +85,7 @@ def parse_kinomap(text: str) -> dict:
     if not m:
         raise ValueError(f"Kann Datum nicht aus erster Zeile lesen: {lines[0]!r}")
     day, mon = int(m.group(1)), int(m.group(2))
-    date = datetime.date(2026, mon, day)
+    date = datetime.date(int(m.group(3)), mon, day)
 
     # route name = the line immediately before the first purely-numeric line
     route = None

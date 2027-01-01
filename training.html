@@ -364,7 +364,8 @@ function parseCSV(text){
   return rows.filter(r=>r.length>1||r[0]!=='');
 }
 
-function parseDate(s){const[d,m]=s.split('.');return new Date(2026,parseInt(m)-1,parseInt(d));}
+// The log has no year. It starts on 25 May 2026, so an earlier day of the year belongs to 2027 (good until May 2027).
+function parseDate(s){const[d,m]=s.split('.').map(Number);return new Date(m<5||(m===5&&d<25)?2027:2026,m-1,d);}
 function formatDate(dt){return `${dt.getDate()}.${dt.getMonth()+1}`;}
 // Week 1 starts on the date of the CSV's first row (set in loadSessions) — fixed 7-day blocks from there,
 // not ISO weeks. Math.round on the day count keeps a daylight-saving hour from shifting a week boundary.
@@ -433,7 +434,7 @@ const maxWeek=Math.max(...sessions.map(s=>s.w));
 const endDate=sessions.reduce((mx,s)=>{const d=parseDate(s.dat);return d>mx?d:mx;},startDate);
 
 document.title=`Training Dashboard W1–W${maxWeek}`;
-document.getElementById('subRange').textContent=`${formatGerman(startDate)} – ${formatGerman(endDate)} 2026 · Woche 1–${maxWeek}`;
+document.getElementById('subRange').textContent=`${formatGerman(startDate)} ${startDate.getFullYear()} – ${formatGerman(endDate)} ${endDate.getFullYear()} · Woche 1–${maxWeek}`;
 
 // ---- HERO METRICS ----
 const real=sessions.filter(s=>s.k!=null);
