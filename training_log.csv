@@ -303,3 +303,4 @@ Datum,Nr,Dauer_sek,Kcal,Watt,MaxHF,Rec,RR_ruhe,RR_training,RR_abend,Kinomap,Stre
 31.12,236,1988,328,173,116,,,131/77/86,,,,15.07,73,269,,,23,46.8,"Wien (3D-Spiel), Donnerstag 31.12., 33 min, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 173 W, nach drei Ruhetagen, ohne Kinomap"
 31.12,237,2033,327,168,114,,,142/86/89,,,,15.07,73,276,,,23,47.4,"Wien (3D-Spiel), Rennen, Donnerstag 31.12. abends, 34 min, 2. Einheit des Tages, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 168 W, ohne Kinomap"
 1.1,238,2459,428,182,111,,,123/79/85,,,,19.18,75,277,,,23,48.2,"Wien (3D-Spiel), Rennen, Freitag 1.1., 41 min, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 182 W, ohne Kinomap"
+2.1,–,,,,,,144/85/77 (09:28),,,,,,,,,,,,
