@@ -304,3 +304,4 @@ Datum,Nr,Dauer_sek,Kcal,Watt,MaxHF,Rec,RR_ruhe,RR_training,RR_abend,Kinomap,Stre
 31.12,237,2033,327,168,114,,,142/86/89,,,,15.07,73,276,,,23,47.4,"Wien (3D-Spiel), Rennen, Donnerstag 31.12. abends, 34 min, 2. Einheit des Tages, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 168 W, ohne Kinomap"
 1.1,238,2459,428,182,111,,,123/79/85,,,,19.18,75,277,,,23,48.2,"Wien (3D-Spiel), Rennen, Freitag 1.1., 41 min, Vorgabe im Spiel 150 W (laut Log), gefahren Ø 182 W, ohne Kinomap"
 2.1,–,,,,,,144/85/77 (09:28),,,,,,,,,,,,
+2.1,239,2419,430,186,119,,,118/68/91,,,,21.46,76,364,,,23,48.8,"Donauinsel (3D-Spiel), Samstag 2.1., 40 min, Vorgabe im Spiel 180 W (laut Log), sehr angestrengt trotz niedrigem Puls, RR danach niedrig, ohne Kinomap"
